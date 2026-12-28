@@ -1,6 +1,6 @@
 # CRAB - Cli Response Action Buddy:
 ## A Rust-based command line tool for Incident Response.
----
+
 ### DISCLAIMER:
 This tool is very much still work in progress and is being worked on solely by me. Currently, the features available are limited to just IP report grabs from VirusTotal.
 However, the features that will eventually ship are:
